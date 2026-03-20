@@ -1,6 +1,4 @@
-UGAFootball.sh
 entertainment/
-organizer.sh
 output.txt
 recipes/
 sports/
