@@ -1,0 +1,6 @@
+entertainment/
+output.txt
+recipes/
+sports/
+technology/
+travel/
